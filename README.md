@@ -12,7 +12,7 @@ Each friends pays: 21
 Leftover:3 
 Is friends count even? true
 Can wallet pay? true
-Number ten: Nan
+Number ten: NaN
 
 ##Description
 This program converts a text bill into a number, calculates each friend`s share, finds the leftover amount, checks whether the number of friend is even , and checks payment conditions.
